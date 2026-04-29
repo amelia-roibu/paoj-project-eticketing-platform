@@ -53,7 +53,6 @@ public class Location {
                 "id='" + id + '\'' +
                 ", nume='" + nume + '\'' +
                 ", adresa='" + adresa + '\'' +
-                ", seats=" + Arrays.toString(seats) +
                 '}';
     }
 }
